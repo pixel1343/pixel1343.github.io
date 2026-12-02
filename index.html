@@ -1,0 +1,1346 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>佑果影视_原创短片与影像创作平台_高清正版视频社区</title>
+<meta name="description" content="佑果影视官方网站，专注原创短片、纪实影像与影像创作者社区，提供高清正版内容、创作者扶持与品牌影像合作，打造值得信赖的视频内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23131b2b'/%3E%3Cpath d='M24 18l22 14-22 14z' fill='%23ffd166'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#131b2b;
+  --ink-soft:#36405a;
+  --muted:#6b7488;
+  --line:#e3e6ee;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --brand:#1e5bff;
+  --brand-deep:#0c3ecf;
+  --accent:#ffd166;
+  --coral:#ff6b5a;
+  --mint:#19b48a;
+  --radius:18px;
+  --shadow:0 12px 32px rgba(19,27,43,.08);
+  --top-offset:104px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+h1,h2,h3,h4{margin:0;line-height:1.28;letter-spacing:.2px;}
+p{margin:0 0 12px;}
+ul{margin:0;padding:0;list-style:none;}
+section{scroll-margin-top:var(--top-offset);}
+.wrap{width:min(1180px,92%);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+
+/* ===== 吸顶公告 + 页头 ===== */
+.sticky-shell{
+  position:sticky;top:0;z-index:80;
+  background:rgba(246,247,251,.94);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.announce{
+  background:linear-gradient(90deg,var(--ink) 0%,#20304f 55%,#123069 100%);
+  color:#e9edf7;
+  font-size:13px;
+  letter-spacing:.2px;
+}
+.announce .wrap{
+  display:flex;align-items:center;gap:12px;
+  padding:8px 0;min-height:36px;flex-wrap:wrap;
+}
+.announce .tag{
+  background:var(--accent);color:#2b2200;font-weight:700;
+  padding:1px 9px;border-radius:999px;font-size:12px;flex:none;
+}
+.announce .ticker{flex:1;min-width:0;overflow:hidden;}
+.announce .ticker-inner{display:flex;gap:36px;}
+
+.site-header{padding:12px 0;}
+.header-inner{display:flex;align-items:center;gap:22px;}
+.brand{display:flex;align-items:center;gap:10px;flex:none;}
+.brand-mark{
+  width:42px;height:42px;border-radius:12px;flex:none;
+  background:var(--ink);display:grid;place-items:center;
+}
+.brand-mark svg{width:20px;height:20px;}
+.brand-text b{display:block;font-size:19px;letter-spacing:1px;}
+.brand-text span{display:block;font-size:11px;color:var(--muted);letter-spacing:2.4px;}
+.nav{display:flex;gap:4px;flex:1;min-width:0;flex-wrap:wrap;}
+.nav a{
+  font-size:14.5px;color:var(--ink-soft);padding:8px 13px;border-radius:10px;
+  transition:.2s;white-space:nowrap;
+}
+.nav a:hover{background:#eaeefb;color:var(--brand-deep);}
+.header-tools{display:flex;align-items:center;gap:10px;flex:none;}
+.search-box{
+  display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:7px 14px;min-width:210px;
+}
+.search-box input{
+  border:0;outline:0;font-size:14px;width:100%;background:transparent;color:var(--ink);
+}
+.search-box button{
+  border:0;background:none;color:var(--brand-deep);font-size:14px;padding:0;font-weight:600;
+}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  border-radius:999px;border:1px solid transparent;font-size:14.5px;
+  padding:9px 20px;transition:.22s;white-space:nowrap;font-weight:600;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(30,91,255,.28);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-1px);}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);}
+.btn-soft{background:#eef2ff;color:var(--brand-deep);}
+.btn-soft:hover{background:#e0e8ff;}
+.btn-sm{padding:6px 14px;font-size:13px;}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:42px;height:42px;place-items:center;
+}
+.menu-toggle span{display:block;width:18px;height:2px;background:var(--ink);margin:3px 0;border-radius:2px;}
+.search-hint{
+  display:none;font-size:13px;color:var(--brand-deep);background:#eef2ff;
+  border-radius:10px;padding:8px 14px;margin:10px 0 0;
+}
+.search-hint.show{display:block;}
+
+/* ===== 首屏 5:5 大幅图文 ===== */
+.hero{padding:52px 0 26px;}
+.hero-grid{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:44px;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;
+  color:var(--brand-deep);background:#e7edff;border-radius:999px;padding:5px 14px;
+  letter-spacing:.6px;margin-bottom:18px;
+}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--coral);}
+.hero h1{
+  font-size:clamp(34px,4.6vw,58px);
+  letter-spacing:1px;
+  margin-bottom:18px;
+}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero-lead{font-size:16.5px;color:var(--ink-soft);max-width:34em;margin-bottom:14px;}
+.hero-desc{
+  font-size:14.8px;color:var(--muted);max-width:36em;
+  border-left:3px solid var(--accent);padding-left:14px;margin-bottom:24px;
+}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:30px;}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:520px;}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:14px 16px;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:clamp(20px,2.4vw,26px);color:var(--brand-deep);letter-spacing:.5px;}
+.stat span{font-size:12.5px;color:var(--muted);}
+.hero-visual{position:relative;}
+.hero-visual .frame{
+  border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(19,27,43,.2);
+  border:6px solid #fff;background:#fff;
+}
+.hero-visual .frame img{width:100%;height:auto;aspect-ratio:16/11;object-fit:cover;}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:14px;
+  padding:12px 18px;box-shadow:var(--shadow);border:1px solid var(--line);
+  display:flex;align-items:center;gap:10px;
+}
+.hero-badge .dot{width:9px;height:9px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 5px rgba(25,180,138,.18);}
+.hero-badge small{display:block;font-size:11.5px;color:var(--muted);letter-spacing:1px;}
+.hero-badge strong{font-size:14px;}
+
+/* ===== 通用板块头 ===== */
+.section{padding:56px 0;}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:30px;flex-wrap:wrap;}
+.section-head .kicker{font-size:12.5px;letter-spacing:3px;color:var(--brand-deep);font-weight:700;margin-bottom:8px;}
+.section-head h2{font-size:clamp(23px,2.9vw,32px);letter-spacing:.6px;}
+.section-head p{color:var(--muted);font-size:14.5px;max-width:38em;margin:8px 0 0;}
+.section-head .head-actions{display:flex;gap:10px;flex-wrap:wrap;}
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* ===== 焦点 + 视频条目 ===== */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;margin-bottom:34px;}
+.focus-main{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+}
+.focus-main .cover{position:relative;}
+.focus-main .cover img{width:100%;aspect-ratio:16/9;object-fit:cover;}
+.cover-tag{
+  position:absolute;left:14px;top:14px;background:rgba(19,27,43,.82);color:#fff;
+  font-size:12px;padding:4px 12px;border-radius:999px;letter-spacing:.5px;
+}
+.focus-main .body{padding:22px 24px 24px;}
+.focus-main h3{font-size:22px;margin-bottom:10px;}
+.focus-main p{color:var(--ink-soft);font-size:14.5px;}
+.meta-line{display:flex;flex-wrap:wrap;gap:14px;font-size:12.8px;color:var(--muted);align-items:center;margin-top:14px;}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;}
+.chip{font-size:12px;background:#eef2ff;color:var(--brand-deep);border-radius:999px;padding:3px 11px;}
+.side-list{display:flex;flex-direction:column;gap:14px;}
+.side-card{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;
+  transition:.22s;display:flex;gap:14px;align-items:flex-start;
+}
+.side-card:hover{transform:translateY(-3px);border-color:#c6d3ff;box-shadow:var(--shadow);}
+.side-card .num{
+  flex:none;width:34px;height:34px;border-radius:10px;background:#eef2ff;color:var(--brand-deep);
+  display:grid;place-items:center;font-weight:800;font-size:15px;
+}
+.side-card h3{font-size:16px;margin-bottom:5px;}
+.side-card p{font-size:13.4px;color:var(--muted);margin:0;}
+.video-list{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line);}
+.video-row{
+  display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:18px;align-items:center;
+  padding:20px 4px;border-bottom:1px solid var(--line);
+}
+.video-row .idx{font-size:22px;font-weight:800;color:#c9d0e2;letter-spacing:1px;}
+.video-row h3{font-size:17px;margin-bottom:6px;}
+.video-row p{font-size:13.6px;color:var(--muted);margin:0 0 8px;}
+.video-row .row-meta{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);}
+.row-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:6px 13px;font-size:12.8px;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);}
+.act.on{background:#ffe9e5;border-color:#ffc9c0;color:#c62f1b;}
+.act.saved{background:#fff3d6;border-color:#ffe2a1;color:#8a6100;}
+
+/* ===== 关键词解析 ===== */
+.insight-grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:34px;}
+.insight-grid h2{margin-bottom:16px;}
+.insight-grid h3{font-size:19px;margin:24px 0 8px;padding-left:12px;border-left:4px solid var(--brand);}
+.insight-grid p{color:var(--ink-soft);font-size:15px;}
+.insight-aside{display:flex;flex-direction:column;gap:16px;}
+.aside-card{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:var(--shadow);
+}
+.aside-card h3{font-size:16px;margin-bottom:12px;}
+.aside-card ul li{
+  font-size:13.6px;color:var(--ink-soft);padding:9px 0;border-bottom:1px dashed var(--line);
+  display:flex;justify-content:space-between;gap:10px;
+}
+.aside-card ul li:last-child{border-bottom:0;}
+.aside-card li b{color:var(--brand-deep);}
+
+/* ===== 专题 ===== */
+.topic-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:20px;}
+.topic-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.22s;
+}
+.topic-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.topic-card img{width:100%;aspect-ratio:16/9;object-fit:cover;}
+.topic-card .body{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column;}
+.topic-card h3{font-size:17.5px;margin-bottom:8px;}
+.topic-card p{font-size:13.6px;color:var(--muted);margin-bottom:12px;}
+.status{
+  display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;
+  color:#0d7a5b;background:#e2f7ef;border-radius:999px;padding:3px 11px;margin-bottom:12px;align-self:flex-start;
+}
+.status.updating{color:#8a6100;background:#fff3d6;}
+.topic-card ol{margin:0;padding-left:18px;color:var(--ink-soft);font-size:13.4px;}
+.topic-card ol li{margin-bottom:6px;}
+.topic-feature{grid-column:span 1;}
+.topic-feature h3{font-size:21px;}
+
+/* ===== 作者矩阵 ===== */
+.author-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
+.author-card{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;
+  display:flex;flex-direction:column;gap:12px;transition:.22s;
+}
+.author-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#c6d3ff;}
+.author-top{display:flex;align-items:center;gap:12px;}
+.avatar{
+  width:52px;height:52px;border-radius:50%;flex:none;display:grid;place-items:center;
+  color:#fff;font-weight:800;font-size:19px;letter-spacing:1px;
+}
+.author-top h3{font-size:16.5px;}
+.author-top span{font-size:12.3px;color:var(--muted);}
+.author-card p{font-size:13.5px;color:var(--ink-soft);margin:0;}
+.author-nums{display:flex;gap:16px;font-size:12.6px;color:var(--muted);}
+.author-nums b{color:var(--ink);}
+.author-card .btn{align-self:flex-start;}
+
+/* ===== 评价 双列短评 ===== */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
+.comment-card{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;
+  display:flex;flex-direction:column;gap:10px;
+}
+.comment-head{display:flex;align-items:center;gap:10px;}
+.comment-head .avatar{width:38px;height:38px;font-size:14px;}
+.comment-head b{font-size:14px;}
+.comment-head span{font-size:12px;color:var(--muted);}
+.stars{color:#f2a900;font-size:13px;letter-spacing:2px;}
+.comment-card p{font-size:13.8px;color:var(--ink-soft);margin:0;}
+.comment-card .c-meta{font-size:12.2px;color:var(--muted);}
+
+/* ===== 动态 + 合作 ===== */
+.two-col{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;}
+.timeline{position:relative;padding-left:26px;}
+.timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line);}
+.tl-item{position:relative;padding-bottom:22px;}
+.tl-item::before{
+  content:"";position:absolute;left:-24px;top:7px;width:11px;height:11px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.tl-item time{font-size:12.4px;color:var(--brand-deep);font-weight:700;letter-spacing:.5px;}
+.tl-item h3{font-size:16px;margin:4px 0 4px;}
+.tl-item p{font-size:13.5px;color:var(--muted);margin:0;}
+.partner-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;}
+.partner{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;
+  display:flex;align-items:center;gap:12px;font-size:14px;font-weight:600;
+}
+.partner .p-dot{width:34px;height:34px;border-radius:10px;flex:none;display:grid;place-items:center;color:#fff;font-size:13px;}
+
+/* ===== FAQ ===== */
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;
+  transition:.2s;
+}
+details[open]{border-color:#c6d3ff;box-shadow:var(--shadow);}
+summary{
+  cursor:pointer;font-size:15px;font-weight:600;list-style:none;
+  display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"+";color:var(--brand);font-size:19px;font-weight:400;flex:none;}
+details[open] summary::after{content:"−";}
+details p{font-size:13.8px;color:var(--ink-soft);margin:10px 0 0;}
+
+/* ===== 投稿 CTA ===== */
+.cta{
+  background:linear-gradient(120deg,#101a30 0%,#15326f 60%,#1e5bff 130%);
+  border-radius:24px;padding:44px 42px;color:#fff;
+  display:flex;align-items:center;justify-content:space-between;gap:26px;flex-wrap:wrap;
+}
+.cta h2{font-size:clamp(22px,2.8vw,30px);margin-bottom:10px;}
+.cta p{color:#cfdaf5;font-size:14.5px;max-width:40em;margin:0;}
+.cta .btn-primary{background:var(--accent);color:#2b2200;box-shadow:none;}
+.cta .btn-primary:hover{background:#ffdf8f;}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.35);}
+.cta .btn-ghost:hover{border-color:#fff;color:#fff;}
+
+/* ===== 页脚 ===== */
+footer{background:#0d1524;color:#b9c3d6;padding:54px 0 26px;margin-top:20px;}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px;margin-bottom:34px;}
+.foot-brand b{color:#fff;font-size:19px;letter-spacing:1px;display:block;margin-bottom:10px;}
+.foot-brand p{font-size:13.4px;color:#8d99b1;margin:0 0 8px;}
+.foot-col h3{color:#fff;font-size:14.5px;margin-bottom:12px;letter-spacing:.6px;}
+.foot-col a,.foot-col span{display:block;font-size:13.3px;color:#8d99b1;padding:5px 0;transition:.2s;}
+.foot-col a:hover{color:#fff;}
+.foot-bottom{
+  border-top:1px solid #1d2942;padding-top:18px;display:flex;justify-content:space-between;
+  gap:14px;flex-wrap:wrap;font-size:12.6px;color:#74809a;
+}
+
+/* ===== 弹窗 & Toast ===== */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(13,21,36,.55);z-index:200;
+  display:none;align-items:center;justify-content:center;padding:20px;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:20px;width:min(520px,100%);padding:28px;
+  box-shadow:0 30px 80px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{font-size:19px;margin-bottom:8px;}
+.modal p{font-size:14px;color:var(--muted);}
+.modal label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px;}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;
+  font-size:14px;font-family:inherit;outline:0;
+}
+.modal input:focus,.modal textarea:focus,.modal select:focus{border-color:var(--brand);}
+.modal .modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:20px;flex-wrap:wrap;}
+.modal .close{
+  float:right;border:0;background:#f1f3f9;width:32px;height:32px;border-radius:50%;
+  font-size:17px;color:var(--ink-soft);line-height:1;
+}
+.toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:11px 22px;border-radius:999px;
+  font-size:13.6px;opacity:0;pointer-events:none;transition:.28s;z-index:300;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:18px;
+  box-shadow:var(--shadow);display:none;place-items:center;z-index:90;
+}
+#toTop.show{display:grid;}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:32px;}
+  .focus-grid{grid-template-columns:1fr;}
+  .insight-grid{grid-template-columns:1fr;}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .author-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .two-col{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:760px){
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);padding:12px 4%;flex-direction:column;gap:2px;
+    box-shadow:0 18px 30px rgba(19,27,43,.14);
+  }
+  .nav.open{display:flex;}
+  .header-inner{position:relative;flex-wrap:wrap;}
+  .menu-toggle{display:grid;margin-left:auto;}
+  .header-tools{order:3;width:100%;}
+  .search-box{width:100%;min-width:0;}
+  .header-tools .btn-primary{display:none;}
+  .topic-grid,.author-grid,.comment-grid,.faq,.partner-grid{grid-template-columns:1fr;}
+  .video-row{grid-template-columns:1fr;gap:10px;}
+  .video-row .idx{display:none;}
+  .row-actions{justify-content:flex-start;}
+  .stats{grid-template-columns:1fr;}
+  .cta{padding:30px 24px;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-badge{left:8px;bottom:8px;padding:9px 13px;}
+  .section{padding:42px 0;}
+  :root{--top-offset:150px;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-shell">
+  <div class="announce">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <div class="ticker">
+        <div class="ticker-inner">
+          <span>《城边二十分钟》第 6 集上线，佑果影视 4K 修复版同步开放</span>
+          <span>年度「果核计划」创作者扶持报名通道已开启，面向原创短片团队</span>
+          <span>冬季影像展映单元新增 12 部正版高清作品</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="佑果影视官网首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><path d="M24 18l22 14-22 14z" fill="#ffd166"/></svg>
+        </span>
+        <span class="brand-text">
+          <b>佑果影视</b>
+          <span>YOUGUO FILM</span>
+        </span>
+      </a>
+      <nav class="nav" id="mainNav" aria-label="主导航">
+        <a href="#focus">焦点内容</a>
+        <a href="#insight">品牌解析</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#voices">口碑评价</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+      <div class="header-tools">
+        <div class="search-box">
+          <input type="search" id="siteSearch" placeholder="搜索作品、创作者或专题" aria-label="站内搜索">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <button class="btn btn-primary" type="button" data-open="submitModal">投稿入驻</button>
+        <button class="menu-toggle" id="menuToggle" aria-label="展开导航" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="wrap"><div class="search-hint" id="searchHint"></div></div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero wrap" aria-labelledby="heroTitle">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">佑果影视 · 官方网站</span>
+        <h1 id="heroTitle">佑果影视，让<em>原创影像</em>被认真看见</h1>
+        <p class="hero-lead">作为深耕影像领域的视频品牌，佑果影视为企业与创作者搭建高品质内容生态，让每一部原创短片都有稳定的舞台。</p>
+        <p class="hero-desc">我们持续运营纪实、短片、人文与生活方式四条内容线，坚持正版高清与专业制作标准，用真实的镜头记录普通人也值得被记住的时刻。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#focus">进入内容频道</a>
+          <a class="btn btn-ghost" href="#authors">认识创作者</a>
+          <a class="btn btn-soft" href="#topics">查看专题企划</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>4,800+</b><span>正版高清作品</span></div>
+          <div class="stat"><b>260 万</b><span>社区月度观看</span></div>
+          <div class="stat"><b>1,350 位</b><span>签约与入驻创作者</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 550'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23223a6b'/%3E%3Cstop offset='0.55' stop-color='%234a6aa8'/%3E%3Cstop offset='1' stop-color='%23d9a98c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='550' fill='url(%23sky)'/%3E%3Ccircle cx='600' cy='170' r='62' fill='%23ffd166' opacity='0.92'/%3E%3Cpath d='M0 400 L140 310 L250 372 L390 268 L520 356 L660 292 L800 380 L800 550 L0 550 Z' fill='%23131b2b' opacity='0.86'/%3E%3Cpath d='M0 470 L180 402 L340 452 L500 392 L660 446 L800 410 L800 550 L0 550 Z' fill='%230b1120'/%3E%3Crect x='70' y='430' width='3' height='66' fill='%23e9edf7' opacity='0.5'/%3E%3Ccircle cx='71' cy='424' r='7' fill='%23ff6b5a'/%3E%3Crect x='118' y='452' width='120' height='8' rx='4' fill='%23e9edf7' opacity='0.28'/%3E%3Crect x='118' y='472' width='78' height='6' rx='3' fill='%23e9edf7' opacity='0.18'/%3E%3C/svg%3E" alt="佑果影视出品的黄昏山野纪实短片主视觉" width="800" height="550">
+        </div>
+        <div class="hero-badge">
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <small>正在放映</small>
+            <strong>《城边二十分钟》第 6 集</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 焦点内容 + 视频列表 -->
+  <section class="section band" id="focus" aria-labelledby="focusTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">FOCUS / 焦点推荐</div>
+          <h2 id="focusTitle">本周佑果影视焦点内容</h2>
+          <p>由编辑部与社区共同选出的原创精品内容，全部为正版高清授权，支持创作者完整署名与收益结算。</p>
+        </div>
+        <div class="head-actions">
+          <button class="btn btn-ghost btn-sm" type="button" data-toast="已按最新上架排序">最新上架</button>
+          <button class="btn btn-ghost btn-sm" type="button" data-toast="已切换为社区口碑排序">口碑最高</button>
+        </div>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-main">
+          <div class="cover">
+            <span class="cover-tag">本周主推</span>
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%23eef2ff'/%3E%3Crect x='44' y='44' width='712' height='362' rx='18' fill='%231e5bff' opacity='0.1'/%3E%3Ccircle cx='200' cy='180' r='86' fill='%23ffd166'/%3E%3Cpath d='M0 340 Q200 268 400 330 T800 300 L800 450 L0 450 Z' fill='%231e5bff' opacity='0.55'/%3E%3Crect x='420' y='120' width='260' height='14' rx='7' fill='%231e5bff' opacity='0.35'/%3E%3Crect x='420' y='152' width='190' height='12' rx='6' fill='%231e5bff' opacity='0.22'/%3E%3Crect x='420' y='184' width='220' height='12' rx='6' fill='%231e5bff' opacity='0.22'/%3E%3Ccircle cx='452' cy='262' r='32' fill='%23ffffff' opacity='0.9'/%3E%3Cpath d='M443 245l24 17-24 17z' fill='%231e5bff'/%3E%3C/svg%3E" alt="《城边二十分钟》城市边缘人物纪录短片封面" width="800" height="450">
+          </div>
+          <div class="body">
+            <h3>《城边二十分钟》：在城市边缘，拍下被忽略的日常</h3>
+            <p>佑果影视原创纪实组用一年时间跟拍六位城市边缘的普通人，通勤、摆摊、放学、夜宵，每集二十分钟，只做安静记录，不做情绪加工。</p>
+            <div class="chips">
+              <span class="chip">纪录</span><span class="chip">城市探索</span><span class="chip">原创</span>
+            </div>
+            <div class="meta-line">
+              <span>导演：沈知野</span><span>播放 128.6 万</span><span>点赞 4.2 万</span>
+              <span>更新至第 6 集</span>
+            </div>
+            <div class="meta-line">
+              <button class="act" type="button" data-like="128600">点赞 <b class="like-num">4.2万</b></button>
+              <button class="act save-btn" type="button">收藏</button>
+              <button class="act" type="button" data-share="城边二十分钟">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="side-list">
+          <a class="side-card" href="#insight">
+            <span class="num">01</span>
+            <div>
+              <h3>《手作人的四季》冬季篇</h3>
+              <p>木工、陶艺、制伞三位手艺人，在冬天的工作台前完成一件作品的全过程。</p>
+            </div>
+          </a>
+          <a class="side-card" href="#insight">
+            <span class="num">02</span>
+            <div>
+              <h3>一次关于「真实」的行业观察</h3>
+              <p>佑果影视内容团队与四位纪录片导演对谈，聊影像创作里最难坚持的部分。</p>
+            </div>
+          </a>
+          <a class="side-card" href="#insight">
+            <span class="num">03</span>
+            <div>
+              <h3>厨房里的三分钟：家常年味</h3>
+              <p>把镜头架在灶台边，记录一顿普通晚饭的准备过程，声音全部现场收音。</p>
+            </div>
+          </a>
+          <a class="side-card" href="#insight">
+            <span class="num">04</span>
+            <div>
+              <h3>新人榜：本月值得关注的五位创作者</h3>
+              <p>他们的共同点是——镜头很稳，叙事很慢，但让人愿意看完。</p>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="video-list" id="videoList">
+        <article class="video-row" data-text="山野 徒步 户外 记录">
+          <span class="idx">01</span>
+          <div>
+            <h3>翻过第三道岭：一个人的山野徒步记录</h3>
+            <p>48 小时无补给的独行路线，全程手持拍摄，保留呼吸声与风声，没有配乐。</p>
+            <div class="row-meta"><span>作者：路远</span><span>标签：户外活动 / 日常记录</span><span>播放 36.4 万 · 收藏 1.8 万</span></div>
+          </div>
+          <div class="row-actions">
+            <button class="act" type="button" data-like="36400">点赞</button>
+            <button class="act save-btn" type="button">收藏</button>
+            <button class="act" type="button" data-share="翻过第三道岭">分享</button>
+          </div>
+        </article>
+
+        <article class="video-row" data-text="纪录片 剪辑 教程 干货">
+          <span class="idx">02</span>
+          <div>
+            <h3>纪录片剪辑的五个节奏点：从素材到成片</h3>
+            <p>佑果影视后期组公开内部剪辑流程，含素材整理表、情绪曲线与声音层次示范。</p>
+            <div class="row-meta"><span>作者：后期组阿参</span><span>标签：教程干货 / 创作幕后</span><span>播放 21.7 万 · 收藏 2.6 万</span></div>
+          </div>
+          <div class="row-actions">
+            <button class="act" type="button" data-like="21700">点赞</button>
+            <button class="act save-btn" type="button">收藏</button>
+            <button class="act" type="button" data-share="纪录片剪辑的五个节奏点">分享</button>
+          </div>
+        </article>
+
+        <article class="video-row" data-text="美食 烹饪 家庭 治愈">
+          <span class="idx">03</span>
+          <div>
+            <h3>灶台边的晚饭：三道家常菜的现场收音</h3>
+            <p>没有旁白，没有摆盘特写，只有油锅声和家人的聊天，被社区称为最治愈的一集。</p>
+            <div class="row-meta"><span>作者：小满厨房</span><span>标签：美食烹饪 / 生活方式</span><span>播放 52.1 万 · 收藏 3.4 万</span></div>
+          </div>
+          <div class="row-actions">
+            <button class="act" type="button" data-like="52100">点赞</button>
+            <button class="act save-btn" type="button">收藏</button>
+            <button class="act" type="button" data-share="灶台边的晚饭">分享</button>
+          </div>
+        </article>
+
+        <article class="video-row" data-text="访谈 行业 观察 品牌">
+          <span class="idx">04</span>
+          <div>
+            <h3>四位导演聊真实：影像创作里的取舍与坚持</h3>
+            <p>佑果影视年度行业观察对谈，讨论拍摄伦理、被拍摄者关系以及创作者的自我怀疑。</p>
+            <div class="row-meta"><span>作者：编辑部</span><span>标签：人物访谈 / 行业观察</span><span>播放 18.9 万 · 收藏 9,600</span></div>
+          </div>
+          <div class="row-actions">
+            <button class="act" type="button" data-like="18900">点赞</button>
+            <button class="act save-btn" type="button">收藏</button>
+            <button class="act" type="button" data-share="四位导演聊真实">分享</button>
+          </div>
+        </article>
+
+        <article class="video-row" data-text="萌宠 日常 治愈 陪伴">
+          <span class="idx">05</span>
+          <div>
+            <h3>它在门口等了三年：一只狗的日常镜头</h3>
+            <p>固定机位拍摄的 90 天素材，剪成 8 分钟，讲的是等待，也是陪伴。</p>
+            <div class="row-meta"><span>作者：南山小院</span><span>标签：萌宠日常 / 情感故事</span><span>播放 96.8 万 · 收藏 5.1 万</span></div>
+          </div>
+          <div class="row-actions">
+            <button class="act" type="button" data-like="96800">点赞</button>
+            <button class="act save-btn" type="button">收藏</button>
+            <button class="act" type="button" data-share="它在门口等了三年">分享</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词解析 / 品牌解析 -->
+  <section class="section" id="insight" aria-labelledby="insightTitle">
+    <div class="wrap insight-grid">
+      <div>
+        <div class="kicker" style="font-size:12.5px;letter-spacing:3px;color:var(--brand-deep);font-weight:700;margin-bottom:8px;">BRAND / 深度解析</div>
+        <h2 id="insightTitle">佑果影视是什么样的视频品牌</h2>
+        <p>佑果影视是一家以原创影像为核心的企业，做三件长期的事：生产自制内容、服务创作者、把高品质影像稳定地送到观众面前。我们不追逐流量峰值，更在意一部作品在三年后是否仍然值得被点开。</p>
+
+        <h3>品牌定位：从网站到内容生态</h3>
+        <p>佑果影视的官方网站同时是内容平台与工作台。观众在这里按兴趣浏览专题、收藏作品、参与评论；创作者则在这里投稿、查看数据、参与扶持计划。我们把这个闭环视作品牌最实际的资产——不是某个爆款，而是一套能持续运营的生产关系。围绕「原创、正版、高清」三条底线，佑果影视与超过一百家影视工作室、独立团队以及品牌方保持合作，形成了一个相对稳定的内容生态。</p>
+
+        <h3>内容标准：专业意味着可被核查</h3>
+        <p>在佑果影视，一部短片进入首页推荐前要通过三道流程：版权与授权文件核验、技术规格检查（分辨率、码率、声音响度）、内容与事实复核。专业不是宣传词，而是一张张可查的表单。我们坚持所有上线作品使用正版音乐与授权素材，所有被拍摄者在成片前确认过自己的影像使用范围。也正因为此，佑果影视的精品内容在社区中积累了较稳定的口碑，一些长期合作的创作者把这里当作自己作品的首发渠道。</p>
+
+        <h3>社区与创作者：让参与成为日常</h3>
+        <p>社区的活力来自具体的互动：一条关于镜头稳定性的讨论、一次对剪辑节奏的争论、一场每季度举办的短片挑战赛。佑果影视每年投入固定预算用于创作者扶持，包括设备借用、后期协作、展映机会与基础收益保底。我们不承诺让每个创作者都被看见，但尽量让优秀的作品不因为缺少资源而被埋没。这种「值得信赖」的关系是慢的，需要一次次按时结算与如实沟通来积累。</p>
+
+        <h3>行业观察：影像的价值在时间里</h3>
+        <p>过去两年，短视频的分发效率不断提升，但完整叙事的空间反而变窄。佑果影视选择在垂直领域继续加码：纪录、人文、生活方式与影像教育。这些内容单位时间的经济回报并不突出，但它们构成了一个品牌真正的厚度。我们相信，当观众看多了快节奏的刺激，会更愿意为一段有耐心的影像停留。这也是佑果影视持续运营的方向——记录真实，保持温度，让影像拥有陪伴成长的力量。</p>
+      </div>
+      <aside class="insight-aside">
+        <div class="aside-card">
+          <h3>品牌关键词速览</h3>
+          <ul>
+            <li>内容底线 <b>原创 · 正版</b></li>
+            <li>技术标准 <b>4K 高清</b></li>
+            <li>社区规模 <b>260 万月度观看</b></li>
+            <li>合作机构 <b>118 家</b></li>
+            <li>年度扶持预算 <b>公开可查</b></li>
+            <li>结算周期 <b>月结 15 日</b></li>
+          </ul>
+        </div>
+        <div class="aside-card">
+          <h3>近期官方页面</h3>
+          <ul>
+            <li><a href="#topics">年度专题企划</a><b>→</b></li>
+            <li><a href="#authors">创作者名录</a><b>→</b></li>
+            <li><a href="#news">企业动态与更新日志</a><b>→</b></li>
+            <li><a href="#faq">投稿与版权帮助</a><b>→</b></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 专题企划 -->
+  <section class="section band" id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">SERIES / 专题企划</div>
+          <h2 id="topicsTitle">佑果影视专题与长期企划</h2>
+          <p>由官方发起、社区共同参与的长线内容项目，持续更新中，欢迎创作者报名参与。</p>
+        </div>
+        <div class="head-actions">
+          <button class="btn btn-soft btn-sm" type="button" data-open="submitModal">报名参与</button>
+        </div>
+      </div>
+
+      <div class="topic-grid">
+        <article class="topic-card topic-feature">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%2313222e'/%3E%3Ccircle cx='620' cy='130' r='74' fill='%2319b48a' opacity='0.75'/%3E%3Cpath d='M0 320 Q160 250 320 306 T640 276 T800 320 L800 450 L0 450 Z' fill='%230a1620'/%3E%3Crect x='70' y='84' width='12' height='210' rx='6' fill='%23ffd166'/%3E%3Crect x='110' y='128' width='180' height='10' rx='5' fill='%23e9edf7' opacity='0.5'/%3E%3Crect x='110' y='156' width='126' height='8' rx='4' fill='%23e9edf7' opacity='0.32'/%3E%3Crect x='110' y='182' width='158' height='8' rx='4' fill='%23e9edf7' opacity='0.32'/%3E%3C/svg%3E" alt="佑果影视城边二十分钟专题企划视觉图" width="800" height="450">
+          <div class="body">
+            <span class="status">持续更新中</span>
+            <h3>「城边二十分钟」影像计划</h3>
+            <p>以一个城市边缘的生活切片为单位，拍摄 20 分钟的安静纪录。目前已上线 6 集，覆盖夜市、渡口、旧厂区、小学门口等场景。</p>
+            <ol>
+              <li>第 4 集：渡口的最后一班船</li>
+              <li>第 5 集：旧厂区门口的理发摊</li>
+              <li>第 6 集：放学后不回家的孩子</li>
+            </ol>
+            <div class="meta-line"><span>官方企划</span><span>已上线 6 集</span><span>12 位创作者参与</span></div>
+          </div>
+        </article>
+
+        <article class="topic-card">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%23fff6e8'/%3E%3Ccircle cx='190' cy='150' r='90' fill='%23ff9f68' opacity='0.7'/%3E%3Crect x='330' y='96' width='300' height='18' rx='9' fill='%23c25b1f' opacity='0.5'/%3E%3Crect x='330' y='134' width='220' height='14' rx='7' fill='%23c25b1f' opacity='0.32'/%3E%3Crect x='330' y='166' width='260' height='14' rx='7' fill='%23c25b1f' opacity='0.32'/%3E%3Cpath d='M0 360 Q200 310 400 352 T800 330 L800 450 L0 450 Z' fill='%23ffb26b' opacity='0.65'/%3E%3C/svg%3E" alt="手作人的四季冬季篇木工工作台视觉图" width="800" height="450">
+          <div class="body">
+            <span class="status updating">冬季篇征集中</span>
+            <h3>手作人的四季</h3>
+            <p>记录手艺人一整年的工作周期，从选材到成品，强调工艺细节与时间成本。</p>
+            <ol>
+              <li>春季篇：把一块木头醒过来</li>
+              <li>秋季篇：陶土与窑火的对话</li>
+              <li>冬季篇：做一把能用十年的伞</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="topic-card">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%23e8f0ff'/%3E%3Crect x='60' y='70' width='680' height='310' rx='16' fill='%231e5bff' opacity='0.08'/%3E%3Ccircle cx='240' cy='225' r='66' fill='%231e5bff' opacity='0.6'/%3E%3Ccircle cx='470' cy='225' r='66' fill='%23ff6b5a' opacity='0.6'/%3E%3Ccircle cx='620' cy='150' r='38' fill='%23ffd166'/%3E%3Crect x='120' y='330' width='240' height='10' rx='5' fill='%231e5bff' opacity='0.3'/%3E%3C/svg%3E" alt="创作者训练营影像教育企划构图视觉图" width="800" height="450">
+          <div class="body">
+            <span class="status">第 3 期报名中</span>
+            <h3>创作者训练营</h3>
+            <p>面向新人的系统训练项目，包含脚本、拍摄、剪辑、版权四个模块，结业作品可直接上线。</p>
+            <ol>
+              <li>模块一：用一句话讲清你的片子</li>
+              <li>模块二：现场收音的十条经验</li>
+              <li>模块三：从素材到成片的完整流程</li>
+            </ol>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作者矩阵 -->
+  <section class="section" id="authors" aria-labelledby="authorsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">CREATORS / 创作者</div>
+          <h2 id="authorsTitle">佑果影视创作者矩阵</h2>
+          <p>他们在佑果影视持续发布原创作品，构成品牌内容生态最真实的那部分。</p>
+        </div>
+        <div class="head-actions">
+          <button class="btn btn-ghost btn-sm" type="button" data-open="authorModal">查看创作规范</button>
+        </div>
+      </div>
+
+      <div class="author-grid">
+        <article class="author-card">
+          <div class="author-top">
+            <div class="avatar" style="background:#1e5bff;">沈</div>
+            <div>
+              <h3>沈知野</h3>
+              <span>纪录 / 城市探索</span>
+            </div>
+          </div>
+          <p>常年在城市边缘取材，喜欢长镜头与自然声。相信一部片子最重要的是被拍摄者的尊严，而不是观众的情绪。代表作《城边二十分钟》。</p>
+          <div class="author-nums"><span>作品 <b>46</b></span><span>粉丝 <b>18.2 万</b></span></div>
+          <button class="btn btn-soft btn-sm" type="button" data-author="沈知野：纪录导演，专注城市边缘题材，佑果影视签约创作者，作品 46 部。">作者信息</button>
+        </article>
+
+        <article class="author-card">
+          <div class="author-top">
+            <div class="avatar" style="background:#19b48a;">路</div>
+            <div>
+              <h3>路远</h3>
+              <span>户外 / 旅行见闻</span>
+            </div>
+          </div>
+          <p>独自走过十几条长线徒步路线，习惯一个人扛机器上山。镜头稳、话少，片子里大量保留环境声，被社区称为「安静的户外记录者」。</p>
+          <div class="author-nums"><span>作品 <b>29</b></span><span>粉丝 <b>9.6 万</b></span></div>
+          <button class="btn btn-soft btn-sm" type="button" data-author="路远：户外影像记录者，擅长长途徒步题材，佑果影视入驻创作者，作品 29 部。">作者信息</button>
+        </article>
+
+        <article class="author-card">
+          <div class="author-top">
+            <div class="avatar" style="background:#ff6b5a;">参</div>
+            <div>
+              <h3>后期组阿参</h3>
+              <span>教程 / 创作幕后</span>
+            </div>
+          </div>
+          <p>佑果影视后期组成员，负责剪辑流程与声音设计教学。讲解细致，喜欢把复杂的节奏问题拆成可执行的小步骤，是社区里被引用最多的技术作者之一。</p>
+          <div class="author-nums"><span>作品 <b>63</b></span><span>粉丝 <b>12.4 万</b></span></div>
+          <button class="btn btn-soft btn-sm" type="button" data-author="后期组阿参：佑果影视后期，专注剪辑与声音设计教学，作品 63 部。">作者信息</button>
+        </article>
+
+        <article class="author-card">
+          <div class="author-top">
+            <div class="avatar" style="background:#c25b1f;">满</div>
+            <div>
+              <h3>小满厨房</h3>
+              <span>美食 / 生活方式</span>
+            </div>
+          </div>
+          <p>拍家里的一日三餐，不摆盘、不写脚本，灶台架好机位就开火。她认为厨房是最容易被忽视的生活现场，也是最值得被记录的地方。</p>
+          <div class="author-nums"><span>作品 <b>88</b></span><span>粉丝 <b>26.7 万</b></span></div>
+          <button class="btn btn-soft btn-sm" type="button" data-author="小满厨房：家常美食影像作者，坚持现场收音与真实厨房场景，作品 88 部。">作者信息</button>
+        </article>
+
+        <article class="author-card">
+          <div class="author-top">
+            <div class="avatar" style="background:#2f3f6b;">南</div>
+            <div>
+              <h3>南山小院</h3>
+              <span>萌宠 / 治愈影像</span>
+            </div>
+          </div>
+          <p>用固定机位记录小院里的猫狗日常，90 天素材剪成 8 分钟。作品节奏很慢，却被大量观众收藏，评论区里常见「看完想回家」的留言。</p>
+          <div class="author-nums"><span>作品 <b>37</b></span><span>粉丝 <b>15.1 万</b></span></div>
+          <button class="btn btn-soft btn-sm" type="button" data-author="南山小院：固定机位萌宠记录者，专注陪伴题材，作品 37 部。">作者信息</button>
+        </article>
+
+        <article class="author-card">
+          <div class="author-top">
+            <div class="avatar" style="background:#7a5cff;">林</div>
+            <div>
+              <h3>林间回声</h3>
+              <span>文化访谈 / 艺术美学</span>
+            </div>
+          </div>
+          <p>做访谈出身，提问克制，擅长让对方把话说完。她的影像常被形容为「有留白的对话」，在佑果影视主持过多场创作者对谈直播。</p>
+          <div class="author-nums"><span>作品 <b>41</b></span><span>粉丝 <b>11.8 万</b></span></div>
+          <button class="btn btn-soft btn-sm" type="button" data-author="林间回声：文化访谈作者，擅长长对话与艺术题材，作品 41 部。">作者信息</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户评价 双列短评 -->
+  <section class="section band" id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">VOICES / 社区口碑</div>
+          <h2 id="voicesTitle">观众怎么说佑果影视</h2>
+          <p>来自社区的真实短评，长短不一，角度各异，我们保留了不同声音。</p>
+        </div>
+        <div class="head-actions">
+          <button class="btn btn-ghost btn-sm" type="button" data-open="commentModal">写下你的评价</button>
+        </div>
+      </div>
+
+      <div class="comment-grid" id="commentGrid">
+        <article class="comment-card">
+          <div class="comment-head">
+            <div class="avatar" style="background:#1e5bff;width:38px;height:38px;font-size:14px;">阿</div>
+            <div><b>阿岚不加班</b><br><span>2026-11-26</span></div>
+          </div>
+          <div class="stars">★★★★★</div>
+          <p>用了一个季度，最喜欢的是它的「慢」。很多平台都在抢注意力，佑果影视反而敢把镜头停住，让人把一件事看完。这对创作者很友好。</p>
+          <div class="c-meta">评价作品：城边二十分钟 第 6 集</div>
+        </article>
+
+        <article class="comment-card">
+          <div class="comment-head">
+            <div class="avatar" style="background:#19b48a;width:38px;height:38px;font-size:14px;">木</div>
+            <div><b>木头人老周</b><br><span>2026-11-22</span></div>
+          </div>
+          <div class="stars">★★★★★</div>
+          <p>作为手作从业者，看到《手作人的四季》真的有点感动。里面没有夸张的煽情，就是把工序做完，拍得也专业。这才是我想看的记录。</p>
+          <div class="c-meta">评价作品：手作人的四季 秋季篇</div>
+        </article>
+
+        <article class="comment-card">
+          <div class="comment-head">
+            <div class="avatar" style="background:#ff6b5a;width:38px;height:38px;font-size:14px;">一</div>
+            <div><b>一只小满</b><br><span>2026-11-19</span></div>
+          </div>
+          <div class="stars">★★★★☆</div>
+          <p>画质确实高清，投屏看也很清楚。唯一的建议是希望能再多一些新人作品推荐，首页主推的几部我基本都看过了。</p>
+          <div class="c-meta">评价平台：内容推荐机制</div>
+        </article>
+
+        <article class="comment-card">
+          <div class="comment-head">
+            <div class="avatar" style="background:#c25b1f;width:38px;height:38px;font-size:14px;">林</div>
+            <div><b>林小满的猫</b><br><span>2026-11-15</span></div>
+          </div>
+          <div class="stars">★★★★★</div>
+          <p>那天在宿舍看《它在门口等了三年》，看到一半哭了。片子其实不长，但情绪很完整。我觉得这就是佑果影视最厉害的地方，能把普通的事拍得值得。</p>
+          <div class="c-meta">评价作品：它在门口等了三年</div>
+        </article>
+
+        <article class="comment-card">
+          <div class="comment-head">
+            <div class="avatar" style="background:#2f3f6b;width:38px;height:38px;font-size:14px;">剪</div>
+            <div><b>剪辑狗小K</b><br><span>2026-11-11</span></div>
+          </div>
+          <div class="stars">★★★★★</div>
+          <p>阿参那期剪辑节奏的讲解，我反复看了三遍，直接把我们团队的工作流改了一遍。内容很实，不灌水，这样的专业内容是能省时间的。</p>
+          <div class="c-meta">评价作品：纪录片剪辑的五个节奏点</div>
+        </article>
+
+        <article class="comment-card">
+          <div class="comment-head">
+            <div class="avatar" style="background:#7a5cff;width:38px;height:38px;font-size:14px;">南</div>
+            <div><b>南风知我意</b><br><span>2026-11-08</span></div>
+          </div>
+          <div class="stars">★★★★☆</div>
+          <p>投稿流程比想象中顺利，版权确认的环节很细，一开始觉得麻烦，后来明白这是对创作者自己的保护。结算也按时，值得信赖。</p>
+          <div class="c-meta">评价服务：投稿与版权流程</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 企业动态 + 合作品牌 -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">NEWS / 企业动态</div>
+          <h2 id="newsTitle">佑果影视企业动态与更新日志</h2>
+          <p>官方发布的品牌资讯、内容更新与合作进展，均为品牌的持续运营记录。</p>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="timeline">
+          <div class="tl-item">
+            <time>2026-11-28</time>
+            <h3>「果核计划」年度创作者扶持开放报名</h3>
+            <p>面向原创短片团队，提供设备借用、后期协作与基础收益保底，报名截止 2027 年 1 月 20 日。</p>
+          </div>
+          <div class="tl-item">
+            <time>2026-11-20</time>
+            <h3>冬季影像展映单元上线</h3>
+            <p>新增 12 部正版高清作品，含纪录、人文与实验短片三个单元，全部支持完整署名与创作者主页跳转。</p>
+          </div>
+          <div class="tl-item">
+            <time>2026-11-12</time>
+            <h3>官方网站播放器升级</h3>
+            <p>优化长片加载与章节跳转，改善移动端连播体验，新增收藏夹批量整理功能。</p>
+          </div>
+          <div class="tl-item">
+            <time>2026-10-30</time>
+            <h3>与三家影像机构达成内容合作</h3>
+            <p>合作将覆盖纪录长片发行、创作者训练营与线下展映，进一步丰富品牌的内容生态。</p>
+          </div>
+        </div>
+
+        <div>
+          <h3 style="font-size:18px;margin-bottom:16px;">合作品牌与伙伴</h3>
+          <div class="partner-grid">
+            <div class="partner"><span class="p-dot" style="background:#1e5bff;">1</span>山海影像工作室</div>
+            <div class="partner"><span class="p-dot" style="background:#19b48a;">2</span>北岸纪录机构</div>
+            <div class="partner"><span class="p-dot" style="background:#ff6b5a;">3</span>拾光器材租赁</div>
+            <div class="partner"><span class="p-dot" style="background:#c25b1f;">4</span>城市场记文化</div>
+            <div class="partner"><span class="p-dot" style="background:#7a5cff;">5</span>声场声音设计</div>
+            <div class="partner"><span class="p-dot" style="background:#2f3f6b;">6</span>木石手作联盟</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + 投稿 CTA -->
+  <section class="section band" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">HELP / 帮助中心</div>
+          <h2 id="faqTitle">佑果影视常见问题</h2>
+          <p>关于投稿、版权、播放与合作的高频问题，点击展开查看。</p>
+        </div>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>如何向佑果影视投稿自己的原创短片？</summary>
+          <p>点击页头或页面底部的「投稿入驻」按钮，填写作品基本信息并上传样片链接。审核团队会在 7 个工作日内反馈，通过后需补充版权与授权文件。</p>
+        </details>
+        <details>
+          <summary>平台对视频的技术规格有什么要求？</summary>
+          <p>建议 1080P 及以上，优先 4K；画面比例 16:9 或 2.39:1；声音响度控制在 -16 LUFS 左右。上线作品统一以高清正版形式呈现。</p>
+        </details>
+        <details>
+          <summary>作品中使用的音乐与素材需要注意什么？</summary>
+          <p>必须使用正版授权音乐或明确可商用素材，并在投稿时上传授权凭证。使用他人影像需取得被拍摄者的书面同意，涉及未成年人须有监护人确认。</p>
+        </details>
+        <details>
+          <summary>创作者在平台的收益如何结算？</summary>
+          <p>按播放与收藏综合计算，每月 15 日结算上月收益，可在创作者工作台查看明细。参与官方企划的作品另有单独的扶持方案。</p>
+        </details>
+        <details>
+          <summary>佑果影视会为创作者提供哪些支持？</summary>
+          <p>包括设备借用、后期协作、展映机会、训练营名额与基础收益保底。年度「果核计划」是最主要的扶持入口，每年开放一次集中报名。</p>
+        </details>
+        <details>
+          <summary>能否申请品牌影像合作或线下展映？</summary>
+          <p>可以。请通过投稿入口选择「品牌合作」，说明项目背景、时间与预算范围，商务团队会与您联系并给出可行性建议。</p>
+        </details>
+      </div>
+
+      <div class="cta" style="margin-top:40px;">
+        <div>
+          <h2>把你的片子，交给一个愿意认真对待它的平台</h2>
+          <p>佑果影视持续开放投稿与品牌合作通道，原创、正版、高清是我们的共同底线，也是这个社区最被认可的部分。</p>
+        </div>
+        <div class="head-actions">
+          <button class="btn btn-primary" type="button" data-open="submitModal">立即投稿</button>
+          <button class="btn btn-ghost" type="button" data-open="contactModal">联系我们</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <b>佑果影视</b>
+        <p>原创影像与视频内容平台，深耕纪录、人文与生活方式领域，为创作者与企业搭建值得信赖的高品质内容生态。</p>
+        <p>官方网站 · 正版高清 · 持续运营中</p>
+      </div>
+      <div class="foot-col">
+        <h3>内容频道</h3>
+        <a href="#focus">焦点推荐</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者名录</a>
+      </div>
+      <div class="foot-col">
+        <h3>关于品牌</h3>
+        <a href="#insight">品牌解析</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助中心</a>
+      </div>
+      <div class="foot-col">
+        <h3>合作与联系</h3>
+        <a href="#faq">投稿入驻</a>
+        <a href="#faq">品牌合作</a>
+        <a href="#voices">社区口碑</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 佑果影视官方网站 版权所有</span>
+      <span>原创内容受版权保护 · 未经授权禁止转载</span>
+      <span>备案号：沪ICP备2026XXXX号</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<!-- 弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="submitTitle">投稿入驻佑果影视</h3>
+    <p>填写基本信息，我们会在 7 个工作日内反馈审核结果。请确保作品为原创或已获得完整授权。</p>
+    <label for="subName">作品名称</label>
+    <input id="subName" type="text" placeholder="例如：城边二十分钟 第 7 集">
+    <label for="subType">作品类型</label>
+    <select id="subType">
+      <option>纪录短片</option>
+      <option>人文访谈</option>
+      <option>生活方式</option>
+      <option>实验影像</option>
+    </select>
+    <label for="subContact">联系方式</label>
+    <input id="subContact" type="text" placeholder="邮箱或手机号">
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" data-toast="投稿信息已提交，等待审核反馈">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="commentModal" role="dialog" aria-modal="true" aria-labelledby="commentTitle">
+  <div class="modal">
+    <button class="close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="commentTitle">写下你的评价</h3>
+    <p>你的反馈会帮助佑果影视把内容与体验做得更好。</p>
+    <label for="cmText">评价内容</label>
+    <textarea id="cmText" rows="4" placeholder="说说你最近看的作品或使用体验"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="cmSubmit">发布评价</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+  <div class="modal">
+    <button class="close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="contactTitle">联系佑果影视</h3>
+    <p>内容合作、品牌影像与展映事务，请通过以下方式与我们取得联系。</p>
+    <p><b>合作邮箱：</b>cooperation@youguofilm.example</p>
+    <p><b>投稿咨询：</b>creator@youguofilm.example</p>
+    <p><b>工作时间：</b>周一至周五 10:00–18:30</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" type="button" data-toast="联系邮箱已复制到剪贴板" id="copyMail">复制邮箱</button>
+      <button class="btn btn-ghost" type="button" data-close>关闭</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="authorTitle">创作者信息</h3>
+    <p id="authorBody">佑果影视创作者均需遵守内容规范：原创署名、版权清晰、尊重被拍摄者。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" type="button" data-close>了解</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toastEl.classList.remove('show');
+    }, 2400);
+  }
+
+  /* 移动端导航 */
+  var menuToggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') {
+      nav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* 搜索反馈与筛选 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var videoList = document.getElementById('videoList');
+  var rows = Array.prototype.slice.call(videoList.querySelectorAll('.video-row'));
+
+  function doSearch() {
+    var q = searchInput.value.trim();
+    if (!q) {
+      searchHint.classList.remove('show');
+      rows.forEach(function (r) { r.style.display = ''; });
+      return;
+    }
+    var hit = 0;
+    rows.forEach(function (r) {
+      var text = (r.getAttribute('data-text') || '') + r.textContent;
+      var match = text.indexOf(q) > -1;
+      r.style.display = match ? '' : 'none';
+      if (match) hit++;
+    });
+    searchHint.textContent = '关键词「' + q + '」在焦点内容中匹配到 ' + hit + ' 条视频条目，已为你筛选显示。';
+    searchHint.classList.add('show');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') { e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function () {
+    if (!searchInput.value.trim()) {
+      rows.forEach(function (r) { r.style.display = ''; });
+      searchHint.classList.remove('show');
+    }
+  });
+
+  /* 点赞 */
+  document.addEventListener('click', function (e) {
+    var likeBtn = e.target.closest('[data-like]');
+    if (likeBtn) {
+      var base = parseInt(likeBtn.getAttribute('data-like'), 10);
+      var on = likeBtn.classList.toggle('on');
+      var numEl = likeBtn.querySelector('.like-num');
+      var val = base + (on ? 1 : 0);
+      if (numEl) {
+        numEl.textContent = (val / 10000).toFixed(1) + '万';
+      } else {
+        likeBtn.textContent = (on ? '已赞 ' : '点赞 ');
+      }
+      toast(on ? '感谢支持，已点赞' : '已取消点赞');
+      return;
+    }
+
+    /* 收藏 */
+    var saveBtn = e.target.closest('.save-btn');
+    if (saveBtn) {
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '已收藏' : '收藏';
+      toast(saved ? '已加入收藏夹' : '已从收藏夹移除');
+      return;
+    }
+
+    /* 分享 */
+    var shareBtn = e.target.closest('[data-share]');
+    if (shareBtn) {
+      var title = shareBtn.getAttribute('data-share');
+      var link = 'https://youguo.example/video';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(title + ' ' + link).then(function () {
+          toast('分享链接已复制，可粘贴给好友');
+        }).catch(function () {
+          toast('分享：' + title);
+        });
+      } else {
+        toast('分享：' + title);
+      }
+      return;
+    }
+
+    /* 通用 toast 按钮 */
+    var tb = e.target.closest('[data-toast]');
+    if (tb) {
+      toast(tb.getAttribute('data-toast'));
+      return;
+    }
+
+    /* 作者信息 */
+    var authorBtn = e.target.closest('[data-author]');
+    if (authorBtn) {
+      document.getElementById('authorBody').textContent = authorBtn.getAttribute('data-author');
+      openModal('authorModal');
+      return;
+    }
+
+    /* 打开弹窗 */
+    var op = e.target.closest('[data-open]');
+    if (op) {
+      openModal(op.getAttribute('data-open'));
+      return;
+    }
+
+    /* 关闭弹窗 */
+    var cl = e.target.closest('[data-close]');
+    if (cl) {
+      closeAll();
+    }
+  });
+
+  /* 弹窗控制 */
+  var masks = Array.prototype.slice.call(document.querySelectorAll('.modal-mask'));
+  function openModal(id) {
+    closeAll();
+    var m = document.getElementById(id);
+    if (m) m.classList.add('show');
+  }
+  function closeAll() {
+    masks.forEach(function (m) { m.classList.remove('show'); });
+  }
+  masks.forEach(function (m) {
+    m.addEventListener('click', function (e) {
+      if (e.target === m) closeAll();
+    });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeAll();
+  });
+
+  /* 评价提交 */
+  var cmSubmit = document.getElementById('cmSubmit');
+  cmSubmit.addEventListener('click', function () {
+    var text = document.getElementById('cmText').value.trim();
+    if (!text) {
+      toast('请先填写评价内容');
+      return;
+    }
+    var grid = document.getElementById('commentGrid');
+    var card = document.createElement('article');
+    card.className = 'comment-card';
+    card.innerHTML = '<div class="comment-head"><div class="avatar" style="background:#1e5bff;width:38px;height:38px;font-size:14px;">我</div><div><b>社区访客</b><br><span>刚刚</span></div></div><div class="stars">★★★★★</div><p></p><div class="c-meta">来自社区评价</div>';
+    card.querySelector('p').textContent = text;
+    grid.insertBefore(card, grid.firstChild);
+    document.getElementById('cmText').value = '';
+    closeAll();
+    toast('评价已发布，感谢你的反馈');
+  });
+
+  /* 复制邮箱 */
+  var copyMail = document.getElementById('copyMail');
+  copyMail.addEventListener('click', function () {
+    var mail = 'cooperation@youguofilm.example';
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(mail).then(function () {
+        toast('联系邮箱已复制到剪贴板');
+      }).catch(function () {
+        toast('联系邮箱：' + mail);
+      });
+    } else {
+      toast('联系邮箱：' + mail);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 520) {
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+  </html>
